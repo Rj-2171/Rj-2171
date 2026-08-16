@@ -185,6 +185,7 @@ Some of my featured projects were developed as collaborative open-source project
     View My GitHub Profile & Contribution Activity →
   </a>
 </p>
+
 ---
 
 ## 🤝 Let's Connect
