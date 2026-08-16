@@ -170,12 +170,21 @@ Developed backend functionality using Java and SQL for invoice processing workfl
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub & Open-Source Activity
+
+Some of my featured projects were developed as collaborative open-source projects through university and industry-sponsored teams, so my contributions span both personal and team repositories.
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rj-2171&show_icons=true&hide_border=true" />
+  <a href="https://github.com/Rj-2171">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rj-2171" alt="Richa's GitHub Streak" />
+  </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Rj-2171">
+    View My GitHub Profile & Contribution Activity →
+  </a>
+</p>
 ---
 
 ## 🤝 Let's Connect
