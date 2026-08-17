@@ -52,7 +52,7 @@ Built backend REST APIs for an AI-powered food search platform, integrating **RA
 
 🏆 **Most Voted Software Engineering Project — 2025**
 
-🔗 **[View Project](https://github.com/the-Shallow/SE-WOLFCAFE/tree/master/proj2/SafeBites)**
+🔗 **[View Project](https://github.com/Rj-2171/SE-Safebites)**
 
 ---
 
@@ -63,7 +63,7 @@ Built backend REST APIs for an AI-powered food search platform, integrating **RA
 
 Built Java backend REST APIs with **Spring Boot and PostgreSQL**, including JWT-based authentication, for a Fidelity Investments-sponsored micro-learning platform.
 
-🔗 **[View Project](https://github.com/apurvagandhi/Micro-Learning-App/)**
+🔗 **[View Project](https://github.com/Rj-2171/Micro-Learning-App)**
 
 ---
 
