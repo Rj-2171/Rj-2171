@@ -31,13 +31,11 @@ At Deloitte, I worked on data engineering and software solutions using **Python,
 ## 🚀 Featured Projects
 
 ### 🛰️ Satellite Image Classification
-#### Vegetation vs Built-Up
+#### Predicting Vegetation vs Built-Up using CNN
 
 `Python` `CNN` `Deep Learning` `Computer Vision` `EuroSAT`
 
 Designed, trained, and evaluated a CNN with batch normalization on **16,000 EuroSAT satellite images**, achieving **93.3% test accuracy** for vegetation vs. built-up land classification.
-
-👥 Lead contributor on a 3-person team
 
 🔗 **[View Project](https://github.com/NCSU-NNDL-Spring26/ProjectFinal-team24)**
 
@@ -50,7 +48,7 @@ Designed, trained, and evaluated a CNN with batch normalization on **16,000 Euro
 
 Built backend REST APIs for an AI-powered food search platform, integrating **RAG-based semantic search** to identify allergens in restaurant menu items.
 
-🏆 **Most Voted Software Engineering Project — 2025**
+🏆 **Most Voted Software Engineering Project - 2025**
 
 🔗 **[View Project](https://github.com/Rj-2171/SE-Safebites)**
 
